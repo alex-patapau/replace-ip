@@ -1,0 +1,76 @@
+{
+  "servers": [
+    {
+      "name": "Сервер 1",
+      "host": "ftp.example.com",
+      "port": 21,
+      "username": "user1",
+      "password": "password1",
+      "timeout": 30,
+      "old_ip": "192.168.1.100",
+      "new_ip": "192.168.1.200",
+      "file_pattern": ".*\\.(conf|config|ini|txt)$",
+      "base_dir": "/path/to/search",
+      "exclude_dirs": [
+        "node_modules",
+        ".git",
+        "cache",
+        "tmp",
+        "temp"
+      ]
+    },
+    {
+      "name": "Сервер 2",
+      "host": "ftp.example2.com",
+      "port": 21,
+      "username": "user2",
+      "password": "password2",
+      "old_ip": "auto",
+      "new_ip": "10.0.0.50",
+      "file_pattern": ".*config.*",
+      "base_dir": "",
+      "exclude_dirs": [
+        "vendor",
+        "storage",
+        "logs"
+      ]
+    },
+    {
+      "name": "Сервер 3",
+      "host": "192.168.1.10",
+      "port": 2121,
+      "username": "admin",
+      "password": "admin123",
+      "old_ip": "172.16.0.1",
+      "new_ip": "172.16.0.2",
+      "file_pattern": ".*\\.(xml|json)$",
+      "base_dir": "/var/www",
+      "exclude_dirs": [
+        "wp-content/uploads",
+        "wp-content/cache",
+        ".htaccess"
+      ]
+    },
+    {
+      "name": "WordPress сервер",
+      "host": "ftp.wordpress.com",
+      "port": 21,
+      "username": "wpuser",
+      "password": "wppass",
+      "old_ip": "192.168.1.50",
+      "new_ip": "192.168.1.51",
+      "file_pattern": ".*\\.php$",
+      "base_dir": "/public_html",
+      "exclude_dirs": [
+        "wp-content/uploads",
+        "wp-content/cache",
+        "wp-content/upgrade",
+        "wp-includes",
+        "node_modules",
+        ".git",
+        "backup"
+      ]
+    }
+  ]
+}
+

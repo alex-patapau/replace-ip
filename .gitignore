@@ -1,0 +1,22 @@
+# Временные директории FTP
+ftp_temp_*/
+
+# Логи
+*.log
+
+# Конфигурационные файлы с паролями (опционально)
+config.json
+!config.example.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Виртуальные окружения
+venv/
+env/
+ENV/
+
